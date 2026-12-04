@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Xcode / Apple
+**/xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+DerivedData/
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Android / Gradle
+OpusOrdinoAndroid/.gradle/
+OpusOrdinoAndroid/build/
+OpusOrdinoAndroid/app/build/
+OpusOrdinoAndroid/local.properties
+OpusOrdinoAndroid/.idea/
+OpusOrdinoAndroid/.cxx/
+*.iml
+.kotlin/
+captures/
+.externalNativeBuild/
